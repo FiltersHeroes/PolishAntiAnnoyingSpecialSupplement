@@ -1,4 +1,5 @@
 poradnikinzyniera.pl##.follow-container > a[href*="/feed"]
+poradnikinzyniera.pl##.blog-panel > div:has(.follow-container)
 poradnikinzyniera.pl##.bi-rss
 0db.pl##.ttip[data-tooltip*="RSS"]
 4kdownload.com##.community__item--feed.community__item
