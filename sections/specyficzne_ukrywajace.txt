@@ -1,6 +1,3 @@
-poradnikinzyniera.pl##.follow-container > a[href*="/feed"]
-poradnikinzyniera.pl##.blog-panel > div:has(.follow-container)
-poradnikinzyniera.pl##.bi-rss
 0db.pl##.ttip[data-tooltip*="RSS"]
 4kdownload.com##.community__item--feed.community__item
 4media.com,agencja-informacyjna.com,bip.dzialdowo.eu,bip.gig.eu,boleslawiec.tv,cadenas.de,centrum.fm,channel9.msdn.com,cooltura24.co.uk,dariusz.wieckiewicz.org,debica24.eu,deccoria.pl,e-plytki.eu,ec.europa.eu,echotygodnik.info,gorlice.tv,interia.pl,kadantiscam.netlify.app,limanowa.in,lokalna.news,lubelska.tv,mmpk.info,mzuim.chorzow.eu,olesnica24.com,piroart.eu,pl.ambafrance.org,pl.near-place.com,portalodo.com,radiomalbork.fm,sejny.info,siatka.org,slubice.tv,support.eset.com,tarnowska.tv,truso.tv,tvdami.eu,tvmaster.eu,wejherowo24.info,wielicka.tv,wielkabrytaniaonline.co.uk##.rss
@@ -412,7 +409,7 @@ pepsieliot.com,rybyakwariowe.eu##.rss-button
 phpcodex.com###fotter .lico, #fotter .sico
 pila.pl##.rss_link
 pism.pl##.boxy_poziom > ul > li:nth-of-type(4)
-pixelnerd.pl##.bi-rss
+pixelnerd.pl,poradnikinzyniera.pl##.bi-rss
 pixelophobia.pl##.footer-social > h4
 pl.aliexpress.com##.product-fix-wrap
 pl.coinmill.com###rsslink
@@ -430,6 +427,8 @@ polsatnews.pl##.nav__item--rss, .container__layout.container__box:nth-of-type(3)
 polskieradio.pl##.submenu-more__link[href="/399/8214"]
 polskikarting.pl##div#social-nav
 polsl.pl##.mainCenterColumnFilterName:has(> a[href^="/_layouts/listfeed.aspx"])
+poradnikinzyniera.pl##.blog-panel > div:has(.follow-container)
+poradnikinzyniera.pl##.follow-container > a[href*="/feed"]
 porozmawiajmyoit.pl##.buzz_rss
 portalautomatyki.pl,portalrolniczy.info##.ninjarss-_rss_css a[href^="/component/ninjarsssyndicator/"]
 portalmedialny.pl##.rss_subscription
