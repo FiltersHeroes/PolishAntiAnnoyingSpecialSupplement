@@ -1,3 +1,4 @@
+pl##button.ids-undecorated-button[aria-label="Udostępnij artykuł"] + button.ids-undecorated-button:not([aria-label]):has(> svg:only-child)
 ###menu_blog_rss
 ##.elementor-social-icon[href*="/feed"]
 ##.s-nie-przegap-google
