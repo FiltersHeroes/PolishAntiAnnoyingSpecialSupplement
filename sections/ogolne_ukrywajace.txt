@@ -1,4 +1,3 @@
-pl##button.ids-undecorated-button[aria-label="Udostępnij artykuł"] + button.ids-undecorated-button:not([aria-label]):has(> svg:only-child)
 ###menu_blog_rss
 ##.elementor-social-icon[href*="/feed"]
 ##.s-nie-przegap-google
@@ -38,6 +37,7 @@ pl##.slide-rss-out-div
 pl##.top-bar .social a[href="/rss"]
 pl##a[href*="/posts/get_list.rss"]
 pl##a[href*="google.com/publications/"] img
+pl##button.ids-undecorated-button[aria-label="Udostępnij artykuł"] + button.ids-undecorated-button:not([aria-label]):has(> svg:only-child)
 pl##footer .social a[href="/rss"]
 pl##footer a[href$="/rss.xml"]
 pl##li > a > .icon-rss
