@@ -4,6 +4,7 @@ on:
   workflow_dispatch: null
   schedule:
     - cron: "55 22 * * 6"
+      timezone: 'Europe/Warsaw'
 
 jobs:
   Aktualizacja:
