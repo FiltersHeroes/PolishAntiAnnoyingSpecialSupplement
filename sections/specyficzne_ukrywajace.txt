@@ -1,5 +1,4 @@
 0db.pl##.ttip[data-tooltip*="RSS"]
-obserwatorlogistyczny.pl##li.social-icons-item:has(.rss-social-icon)
 4kdownload.com##.community__item--feed.community__item
 4media.com,agencja-informacyjna.com,bip.dzialdowo.eu,bip.gig.eu,boleslawiec.tv,cadenas.de,centrum.fm,channel9.msdn.com,cooltura24.co.uk,dariusz.wieckiewicz.org,debica24.eu,deccoria.pl,e-plytki.eu,ec.europa.eu,echotygodnik.info,gorlice.tv,interia.pl,kadantiscam.netlify.app,limanowa.in,lokalna.news,lubelska.tv,mmpk.info,mzuim.chorzow.eu,olesnica24.com,piroart.eu,pl.ambafrance.org,pl.near-place.com,portalodo.com,radiomalbork.fm,sejny.info,siatka.org,slubice.tv,support.eset.com,tarnowska.tv,truso.tv,tvdami.eu,tvmaster.eu,wejherowo24.info,wielicka.tv,wielkabrytaniaonline.co.uk##.rss
 10minut.tv##.td-header-sp-top-widget a[href*="feedburner."]
@@ -391,6 +390,7 @@ nowyzmigrod.eu##.dd-rss-tag-icon
 o2.pl,~poczta.o2.pl##article #article-end ~ div:has(> div a[href*="google.com/publications/"])
 o2.pl,~poczta.o2.pl##div[data-st-area="st-gallery-reactions"] button:has(> svg):has(+ div a[href*="google.com/publications/"])
 obcyjezykpolski.pl,pieknoumyslu.com##.footer-social-item.ast-rss
+obserwatorlogistyczny.pl##li.social-icons-item:has(.rss-social-icon)
 oculino.com##.site-social-icons-rss
 ogloszenioteka.pl##a[href*="ogloszenioteka.pl/feed.php"]
 oiot.pl,tabletowo.pl###top-bar-message
